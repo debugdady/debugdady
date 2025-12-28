@@ -1,16 +1,29 @@
-## Hi there 👋
+## Hi, I’m Yunus 👋
 
-<!--
-**debugdady/debugdady** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & ML undergraduate focused on building real-world products.  
+I work on production-grade mobile, web, and desktop applications, with a strong interest in Generative AI and LLM-based systems.
 
-Here are some ideas to get you started:
+### What I work on
+- Mobile apps (React Native, Expo)
+- Web apps (Next.js, Vite)
+- Desktop apps (Tauri)
+- GenAI products (LLMs, RAG, local inference)
+- Open-source tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools & Technologies
+- Languages: TypeScript, JavaScript, Rust, Python, Java
+- Mobile: React Native, Expo
+- Web: Next.js, Vite
+- Desktop: Tauri
+- AI: LLM APIs, llama.cpp, embeddings, RAG
+- Backend: Node.js, Supabase, Firebase
+- Dev: Git, GitHub, Docker (basic)
+
+### Currently
+- Building open-source React Native UI components library 
+- Developing AI-powered apps and tools
+- Open to internships, freelance work, and entry-level roles
+
+### Reach me
+- LinkedIn: https://linkedin.com/in/skyunus
+- Email: debugdady@gmail.com
